@@ -1,7 +1,7 @@
-from mcp.server.fastmcp import FastMCP
+from mcp.server.mcpserver import MCPServer
 
-# Initialize a standardized Model Context Protocol (MCP) server
-mcp = FastMCP("Hospital-EHR-Connector")
+# Initialize a standardized Model Context Protocol (MCP) server (MCP SDK v2)
+mcp = MCPServer("Hospital-EHR-Connector")
 
 # Mock Electronic Health Record (EHR) database
 MOCK_EHR_DB = {
